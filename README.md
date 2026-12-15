@@ -97,7 +97,7 @@ Glorys_Evaluacion_Integral/
 └── README.md
 ```
 
-El archivo .env es de uso local y no debe publicarse
+El archivo .env es de uso local y no se publico
 en el repositorio.
 
 ## 6. Base de datos
