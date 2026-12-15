@@ -365,11 +365,11 @@ Programación Web Básica.
 ---
 ## Repositorio
 
-
+https://github.com/FVenusTC/Glorys_Evaluacion_Integral
 
 ## Video de exposición
 
-
+https://youtu.be/N-Vj3QpMwfA
 
 ## Alumna
 
