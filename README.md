@@ -23,9 +23,6 @@ El sistema utiliza PHP, SQL Server, una arquitectura MVC
 y una API REST para realizar operaciones de consulta,
 registro, actualización y eliminación de información.
 
-El proyecto integra los conocimientos adquiridos durante
-el curso de Programación Web Básica.
-
 ## 2. Objetivos
 
 ### Objetivo general
@@ -119,10 +116,7 @@ Tablas principales:
 
 ### Paso 1. Base de datos
 
-Si la base de datos hospedaje_glorys_bd ya existe,
-no es necesario ejecutar nuevamente el script de creación.
-
-En caso contrario, ejecutar el archivo:
+Ejecutar el archivo:
 
 database/hospedaje_glorys_bd.sql
 
@@ -162,8 +156,6 @@ Reemplazar TuClaveLocalSegura por una contraseña propia.
 
 Copiar el resultado completo en ADMIN_PASSWORD_HASH
 dentro del archivo .env.
-
-No publicar las credenciales reales.
 
 ### Paso 4. Ejecutar el servidor PHP
 
@@ -247,13 +239,6 @@ POST http://localhost:8000/login
 Seleccionar Body > x-www-form-urlencoded e ingresar
 los campos usuario y clave.
 
-Conservar la cookie PHPSESSID de la sesión.
-
-Para las operaciones POST, PUT y DELETE de la API,
-utilizar el encabezado X-CSRF-Token correspondiente
-a la sesión autenticada.
-
-No publicar contraseñas, cookies ni tokens de seguridad.
 
 ## 11. Pruebas realizadas mediante Postman
 
@@ -340,8 +325,6 @@ y que permanecieron las cuatro categorías originales.
 El proyecto es un prototipo académico de ejecución
 local y no está preparado para un entorno de producción.
 
-Se conservan los módulos CRUD desarrollados en PA4.
-
 Las reservas permiten ingresar el monto y estado
 manualmente. No se automatiza la disponibilidad
 ni se impiden los solapamientos de reservas.
@@ -381,10 +364,7 @@ Programación Web Básica.
 
 ---
 
-## Autor
+## Alumna
 
 **Torres Condori Flor de Venus**
 
-Estudiante de ISIL - 2026
-
-Proyecto académico - Evaluación Integral
